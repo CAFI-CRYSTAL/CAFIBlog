@@ -50,7 +50,7 @@ params:
     logo:
       path: images/logo.svg
       dark: images/logo_dark.svg
-      link: /
+      link: ./
       width: 30
       height: 20
 
